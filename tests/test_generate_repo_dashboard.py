@@ -3,7 +3,9 @@ import unittest
 from pathlib import Path
 
 from scripts.generate_repo_dashboard import (
+    render_activity_graph_svg,
     render_dashboard,
+    render_dino_commits_svg,
     render_languages_svg,
     render_stats_svg,
     summarize_repositories,
@@ -55,13 +57,18 @@ class RepositoryDashboardTests(unittest.TestCase):
 
         stats_svg = render_stats_svg(summary, "Haseebraza12", synced_at="2026-12-06 UTC")
         lang_svg = render_languages_svg(summary, "Haseebraza12", synced_at="2026-12-06 UTC")
+        days = [("2026-12-01", 3), ("2026-12-02", 9), ("2026-12-03", 5), ("2026-12-04", 12)]
+        pulse_svg = render_activity_graph_svg(days, "Haseebraza12")
+        dino_svg = render_dino_commits_svg(days, summary, "Haseebraza12", 29)
 
         self.assertIn('fill="#FAF7F2"', stats_svg)
-        self.assertIn("2 public · 1 private", stats_svg)
-        self.assertIn("Synced 2026-12-06 UTC", stats_svg)
+        self.assertIn("GitHub Overview</title>", stats_svg)
+        self.assertIn("<path ", stats_svg)
         self.assertIn('fill="#FAF7F2"', lang_svg)
-        self.assertIn("Python", lang_svg)
-        self.assertIn("TypeScript", lang_svg)
+        self.assertIn("Language Distribution</title>", lang_svg)
+        self.assertIn('fill="#FAF7F2"', pulse_svg)
+        self.assertIn('fill="#FAF7F2"', dino_svg)
+        self.assertIn("<animateTransform", dino_svg)
 
     def test_update_readme_replaces_only_the_marked_dashboard(self):
         with tempfile.TemporaryDirectory() as directory:

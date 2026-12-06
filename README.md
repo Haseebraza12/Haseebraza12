@@ -1,24 +1,22 @@
 <div align="center">
 
-<!-- HERO BANNER (WARM OFF-WHITE EDITION) -->
+<!-- HERO BANNER (BOLD GOOGLE FONTS · OFF-WHITE EDITION) -->
 <a href="https://portfolio-website-roan-chi-56.vercel.app/">
-  <img alt="Haseeb Raza — Software, AI & Systems" src="./assets/hero-light.svg" width="100%" />
+  <img alt="Haseeb Raza — Software Engineer" src="./assets/hero-light.svg" width="100%" />
 </a>
 
 <br/><br/>
 
-<!-- ANIMATED TYPING SUBHEADLINE (OFF-WHITE CANVAS) -->
-<a href="https://github.com/Haseebraza12">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&pause=1100&color=A95436&background=FAF7F2&center=true&vCenter=true&width=860&height=48&lines=Full-Stack+Web+Engineering+with+TypeScript+%26+Next.js;AI+%26+LLM+Pipelines%2C+RAG+Chatbots+%26+Computer+Vision;Systems+Programming%2C+File+Systems+%26+P2P+in+C+%2F+C%2B%2B;Embedded+Telemetry+%26+Hardware+Monitors+on+ESP32" alt="Typing SVG" />
-</a>
+<!-- ANIMATED FOCUS TICKER (OFF-WHITE CANVAS) -->
+<img src="./assets/typing-ticker.svg" alt="Focus highlights" width="100%" />
 
 <br/><br/>
 
-<!-- DOMAIN BADGES (UNIFIED INK / COPPER / OFF-WHITE PALETTE) -->
-<img src="https://img.shields.io/badge/Full--Stack-FAF7F2?style=for-the-badge&logo=typescript&logoColor=191816&labelColor=FAF7F2&color=E2D9CB" alt="Full-Stack" />
-<img src="https://img.shields.io/badge/AI%20%26%20ML-FAF7F2?style=for-the-badge&logo=pytorch&logoColor=A95436&labelColor=FAF7F2&color=E2D9CB" alt="AI & ML" />
-<img src="https://img.shields.io/badge/Systems%20C%2FC%2B%2B-FAF7F2?style=for-the-badge&logo=cplusplus&logoColor=191816&labelColor=FAF7F2&color=E2D9CB" alt="Systems" />
-<img src="https://img.shields.io/badge/Embedded%20ESP32-FAF7F2?style=for-the-badge&logo=espressif&logoColor=A95436&labelColor=FAF7F2&color=E2D9CB" alt="Embedded" />
+<!-- DOMAIN BADGES (UNIFIED OFF-WHITE / INK / COPPER PALETTE) -->
+<img src="https://img.shields.io/badge/Full--Stack-EFE7DA?style=for-the-badge&logo=typescript&logoColor=191816" alt="Full-Stack" />
+<img src="https://img.shields.io/badge/AI%20%26%20ML-EFE7DA?style=for-the-badge&logo=pytorch&logoColor=A95436" alt="AI & ML" />
+<img src="https://img.shields.io/badge/Systems%20C%2FC%2B%2B-EFE7DA?style=for-the-badge&logo=cplusplus&logoColor=191816" alt="Systems" />
+<img src="https://img.shields.io/badge/Embedded%20ESP32-EFE7DA?style=for-the-badge&logo=espressif&logoColor=A95436" alt="Embedded" />
 
 <br/>
 
@@ -26,8 +24,12 @@
 <a href="https://portfolio-website-roan-chi-56.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-191816?style=for-the-badge&logo=vercel&logoColor=FAF7F2" alt="Portfolio" /></a>
 <a href="https://github.com/Haseebraza12?tab=repositories"><img src="https://img.shields.io/badge/Repositories-A95436?style=for-the-badge&logo=git&logoColor=FAF7F2" alt="Repositories" /></a>
 <a href="https://github.com/Haseebraza12"><img src="https://img.shields.io/badge/GitHub-51483F?style=for-the-badge&logo=github&logoColor=FAF7F2" alt="GitHub" /></a>
-<img src="https://img.shields.io/github/followers/Haseebraza12?label=FOLLOWERS&style=for-the-badge&color=A95436&labelColor=191816" alt="GitHub Followers" />
-<img src="https://komarev.com/ghpvc/?username=Haseebraza12&label=VIEWS&color=A95436&labelColor=191816&style=for-the-badge" alt="Profile Views" />
+<img src="https://img.shields.io/github/followers/Haseebraza12?label=Followers&style=for-the-badge&color=A95436&labelColor=191816" alt="GitHub Followers" />
+<img src="https://img.shields.io/github/stars/Haseebraza12?style=for-the-badge&color=A95436&labelColor=191816" alt="GitHub Stars" />
+
+<br/>
+
+<img src="https://visitor-badge.laobi.icu/badge?page_id=Haseebraza12.profile&left_text=Profile%20Views&left_color=191816&right_color=A95436" alt="Profile Views" />
 
 </div>
 
@@ -58,9 +60,9 @@
 
 <br/><br/>
 
-<!-- LIVE ACTIVITY GRAPH (OFF-WHITE THEME) -->
+<!-- AUTO-SYNCED 30-DAY CONTRIBUTION PULSE (OFF-WHITE THEME) -->
 <a href="https://github.com/Haseebraza12">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Haseebraza12&bg_color=FAF7F2&color=51483F&line=A95436&point=191816&area=true&area_color=D69768&title_color=191816&border_color=E2D9CB&radius=14&custom_title=Contribution%20Pulse" alt="Contribution Activity Graph" width="100%" />
+  <img src="./assets/activity-graph.svg" alt="30-Day Contribution Pulse" width="100%" />
 </a>
 
 </div>
@@ -81,9 +83,9 @@
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,flutter,tailwind&theme=light" alt="Frontend and Mobile" />
 <br/>
-<img src="https://img.shields.io/badge/TypeScript-FAF7F2?style=for-the-badge&logo=typescript&logoColor=191816&color=EFE7DA" alt="TypeScript" />
-<img src="https://img.shields.io/badge/Next.js-FAF7F2?style=for-the-badge&logo=nextdotjs&logoColor=191816&color=EFE7DA" alt="Next.js" />
-<img src="https://img.shields.io/badge/Flutter%20%2F%20Dart-FAF7F2?style=for-the-badge&logo=flutter&logoColor=A95436&color=EFE7DA" alt="Flutter" />
+<img src="https://img.shields.io/badge/TypeScript-EFE7DA?style=for-the-badge&logo=typescript&logoColor=191816" alt="TypeScript" />
+<img src="https://img.shields.io/badge/Next.js-EFE7DA?style=for-the-badge&logo=nextdotjs&logoColor=191816" alt="Next.js" />
+<img src="https://img.shields.io/badge/Flutter%20%2F%20Dart-EFE7DA?style=for-the-badge&logo=flutter&logoColor=A95436" alt="Flutter" />
 
 <br/><br/>
 
@@ -91,10 +93,10 @@
 
 <img src="https://skillicons.dev/icons?i=nodejs,fastapi,flask,pytorch,opencv,sklearn&theme=light" alt="Backend AI and Data" />
 <br/>
-<img src="https://img.shields.io/badge/RAG%20%26%20LLMs-FAF7F2?style=for-the-badge&logo=openai&logoColor=A95436&color=EFE7DA" alt="RAG & LLMs" />
-<img src="https://img.shields.io/badge/Computer%20Vision-FAF7F2?style=for-the-badge&logo=opencv&logoColor=191816&color=EFE7DA" alt="Computer Vision" />
-<img src="https://img.shields.io/badge/Quantization-FAF7F2?style=for-the-badge&logo=python&logoColor=A95436&color=EFE7DA" alt="Quantization" />
-<img src="https://img.shields.io/badge/Info%20Retrieval-FAF7F2?style=for-the-badge&logo=jupyter&logoColor=191816&color=EFE7DA" alt="Information Retrieval" />
+<img src="https://img.shields.io/badge/RAG%20%26%20LLMs-EFE7DA?style=for-the-badge&logo=openai&logoColor=A95436" alt="RAG & LLMs" />
+<img src="https://img.shields.io/badge/Computer%20Vision-EFE7DA?style=for-the-badge&logo=opencv&logoColor=191816" alt="Computer Vision" />
+<img src="https://img.shields.io/badge/Quantization-EFE7DA?style=for-the-badge&logo=python&logoColor=A95436" alt="Quantization" />
+<img src="https://img.shields.io/badge/Info%20Retrieval-EFE7DA?style=for-the-badge&logo=jupyter&logoColor=191816" alt="Information Retrieval" />
 
 <br/><br/>
 
@@ -102,9 +104,9 @@
 
 <img src="https://skillicons.dev/icons?i=linux,docker,git,github,bash,vscode,arduino,postman&theme=light" alt="Systems Embedded and Tooling" />
 <br/>
-<img src="https://img.shields.io/badge/ESP32%20Hardware-FAF7F2?style=for-the-badge&logo=espressif&logoColor=A95436&color=EFE7DA" alt="ESP32" />
-<img src="https://img.shields.io/badge/P2P%20%26%20Networking-FAF7F2?style=for-the-badge&logo=cplusplus&logoColor=191816&color=EFE7DA" alt="Networking" />
-<img src="https://img.shields.io/badge/File%20Systems-FAF7F2?style=for-the-badge&logo=c&logoColor=A95436&color=EFE7DA" alt="File Systems" />
+<img src="https://img.shields.io/badge/ESP32%20Hardware-EFE7DA?style=for-the-badge&logo=espressif&logoColor=A95436" alt="ESP32" />
+<img src="https://img.shields.io/badge/P2P%20%26%20Networking-EFE7DA?style=for-the-badge&logo=cplusplus&logoColor=191816" alt="Networking" />
+<img src="https://img.shields.io/badge/File%20Systems-EFE7DA?style=for-the-badge&logo=c&logoColor=A95436" alt="File Systems" />
 
 </div>
 
@@ -213,13 +215,13 @@ Firmware and monitoring tooling built for ESP32 microcontrollers in C++, surfaci
 
 <div align="center">
 
-<!-- 3D ISOMETRIC CONTRIBUTION CALENDAR (OFF-WHITE #FAF7F2 CANVAS) -->
-<img alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-gitblock.svg" width="100%" />
+<!-- DINO COMMIT RUNNER (CUSTOM OFF-WHITE ANIMATED SVG WITH REAL COMMIT OBSTACLES) -->
+<img alt="Dino jumping over commit obstacles" src="./assets/dino-commits.svg" width="100%" />
 
 <br/><br/>
 
-<!-- ANIMATED CONTRIBUTION SNAKE (WARM COPPER ON LIGHT GRID) -->
-<img alt="GitHub contribution snake" src="https://raw.githubusercontent.com/Haseebraza12/Haseebraza12/output/github-snake.svg" width="100%" />
+<!-- 3D ISOMETRIC CONTRIBUTION CALENDAR (OFF-WHITE #FAF7F2 CANVAS) -->
+<img alt="3D GitHub contribution calendar" src="./profile-3d-contrib/profile-gitblock.svg" width="100%" />
 
 </div>
 

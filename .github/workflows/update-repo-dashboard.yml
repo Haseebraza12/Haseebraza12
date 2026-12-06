@@ -17,7 +17,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
-      - name: Generate repository directory and real-time SVG stat cards
+      - name: Install fontTools for Google Font SVG rendering
+        run: pip install --quiet fonttools
+      - name: Generate repository directory and real-time SVG cards
         env:
           PROFILE_OWNER: ${{ github.repository_owner }}
           PROFILE_REPOS_TOKEN: ${{ secrets.PROFILE_REPOS_TOKEN }}
@@ -27,7 +29,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets/stats-card.svg assets/languages-card.svg
+          git add README.md assets/stats-card.svg assets/languages-card.svg assets/activity-graph.svg assets/dino-commits.svg
           if ! git diff --cached --quiet; then
             git commit -m "Update profile repository dashboard and live stats"
             git push
