@@ -1,16 +1,35 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**Haseebraza12/Haseebraza12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hey, I'm Haseeb 👋
 
-Here are some ideas to get you started:
+**Developer exploring web, AI, and systems projects.**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[Portfolio](https://portfolio-website-roan-chi-56.vercel.app/) · [GitHub Repositories](https://github.com/Haseebraza12?tab=repositories)
+
+</div>
+
+---
+
+### About me
+
+I enjoy turning ideas into practical projects, from web applications and AI experiments to systems and hardware tools. I like learning by building and sharing my work here.
+
+### Featured projects
+
+- [Reimagine IGI](https://github.com/Haseebraza12/reimagine-igi) · TypeScript
+- [Ghost AI](https://github.com/Haseebraza12/Ghost-Ai) · TypeScript
+- [Plotinium OS](https://github.com/Haseebraza12/Plotinium-OS) · TypeScript
+- [PDF ChatBot](https://github.com/Haseebraza12/PDF-ChatBot) · Python
+- [ESP32 Basic Resource Monitor](https://github.com/Haseebraza12/Esp32-Basic-Resource-Monitor) · C++
+
+### Technologies I've used
+
+`TypeScript` · `Python` · `C++` · `Dart` · `HTML`
+
+---
+
+<div align="center">
+
+*Thanks for stopping by — feel free to explore my repositories!*
+
+</div>
