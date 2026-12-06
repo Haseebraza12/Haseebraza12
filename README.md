@@ -39,9 +39,6 @@ I like turning ideas into useful software and learning by building. My work span
 <!-- The contribution calendar is generated daily by GitHub Actions. -->
 ![3D GitHub contribution calendar](./profile-3d-contrib/profile-gitblock.svg)
 
-## Project directory
-
-Once the [read-only token](docs/dashboard-automation.md) is configured, GitHub Actions refreshes this directory daily. Private repository names and descriptions are intentionally visible here; repository contents remain private.
 
 <!-- REPOSITORY_DASHBOARD:START -->
 **98 repositories** &nbsp;·&nbsp; 60 public &nbsp;·&nbsp; 38 private
