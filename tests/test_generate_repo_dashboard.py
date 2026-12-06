@@ -2,7 +2,13 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from scripts.generate_repo_dashboard import render_dashboard, update_readme
+from scripts.generate_repo_dashboard import (
+    render_dashboard,
+    render_languages_svg,
+    render_stats_svg,
+    summarize_repositories,
+    update_readme,
+)
 
 
 class RepositoryDashboardTests(unittest.TestCase):
@@ -31,6 +37,31 @@ class RepositoryDashboardTests(unittest.TestCase):
         self.assertIn("Private repositories (1; names and metadata are public)", dashboard)
         self.assertIn("A public &#124; project", dashboard)
         self.assertIn("[private-tool](https://github.com/Haseebraza12/private-tool)", dashboard)
+
+    def test_summarize_and_render_offwhite_svg_cards(self):
+        repositories = [
+            {"name": "a", "private": False, "language": "Python", "stargazers_count": 5, "forks_count": 2},
+            {"name": "b", "private": False, "language": "TypeScript", "stargazers_count": 3, "forks_count": 1},
+            {"name": "c", "private": True, "language": "Python", "stargazers_count": 0, "forks_count": 0},
+        ]
+        summary = summarize_repositories(repositories, {"followers": 12})
+
+        self.assertEqual(summary["total_repos"], 3)
+        self.assertEqual(summary["public_repos"], 2)
+        self.assertEqual(summary["private_repos"], 1)
+        self.assertEqual(summary["total_stars"], 8)
+        self.assertEqual(summary["total_forks"], 3)
+        self.assertEqual(summary["followers"], 12)
+
+        stats_svg = render_stats_svg(summary, "Haseebraza12", synced_at="2026-12-06 UTC")
+        lang_svg = render_languages_svg(summary, "Haseebraza12", synced_at="2026-12-06 UTC")
+
+        self.assertIn('fill="#FAF7F2"', stats_svg)
+        self.assertIn("2 public · 1 private", stats_svg)
+        self.assertIn("Synced 2026-12-06 UTC", stats_svg)
+        self.assertIn('fill="#FAF7F2"', lang_svg)
+        self.assertIn("Python", lang_svg)
+        self.assertIn("TypeScript", lang_svg)
 
     def test_update_readme_replaces_only_the_marked_dashboard(self):
         with tempfile.TemporaryDirectory() as directory:

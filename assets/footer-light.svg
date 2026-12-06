@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110" role="img" aria-labelledby="footer-title">
+  <title id="footer-title">Haseeb Raza — Footer</title>
+  <defs>
+    <linearGradient id="footer-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#FAF7F2"/>
+      <stop offset="50%" stop-color="#F2EAE0"/>
+      <stop offset="100%" stop-color="#FAF7F2"/>
+    </linearGradient>
+    <linearGradient id="footer-wave" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#D69768"/>
+      <stop offset="50%" stop-color="#A95436"/>
+      <stop offset="100%" stop-color="#D69768"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1198" height="108" rx="18" fill="url(#footer-grad)" stroke="#E2D9CB" stroke-width="1.5"/>
+  <path d="M 1 64 Q 300 32 600 64 T 1199 64 L 1199 109 L 1 109 Z" fill="#EFE7DA" opacity="0.75"/>
+  <path d="M 1 64 Q 300 32 600 64 T 1199 64" fill="none" stroke="url(#footer-wave)" stroke-width="2" opacity="0.65"/>
+  <text x="600" y="42" text-anchor="middle" fill="#51483F" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16">From web interfaces to AI pipelines to low-level systems — learning by building.</text>
+  <text x="600" y="88" text-anchor="middle" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="11.5" letter-spacing="2">HASEEBRAZA12  ·  AUTO-SYNCED PROFILE  ·  OFF-WHITE EDITION</text>
+</svg>

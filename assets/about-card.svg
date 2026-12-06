@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="236" viewBox="0 0 1200 236" role="img" aria-labelledby="about-title about-desc">
+  <title id="about-title">About Haseeb Raza</title>
+  <desc id="about-desc">Editorial off-white summary card covering web, AI, systems, and embedded engineering.</desc>
+
+  <!-- Card Surface -->
+  <rect x="1" y="1" width="1198" height="234" rx="18" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
+
+  <!-- Left Copper Accent Bar -->
+  <rect x="34" y="34" width="5" height="168" rx="2.5" fill="#A95436"/>
+
+  <!-- Eyebrow -->
+  <text x="58" y="52" fill="#A95436" font-family="'SFMono-Regular', Consolas, monospace" font-size="12" font-weight="700" letter-spacing="2">ABOUT  //  ENGINEERING PROFILE</text>
+
+  <!-- Bio Copy -->
+  <text x="58" y="88" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="18.5" font-weight="600">I build practical software across web platforms, AI workflows, and low-level systems.</text>
+  <text x="58" y="120" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">From TypeScript web applications and RAG chatbots to C/C++ file systems, P2P networking, and ESP32 hardware</text>
+  <text x="58" y="146" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15.5">monitors, I enjoy understanding every layer of the stack and turning ideas into clean, working tools.</text>
+
+  <!-- Focus Pills -->
+  <g transform="translate(58, 172)">
+    <rect x="0" y="0" width="186" height="32" rx="16" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+    <circle cx="18" cy="16" r="3.5" fill="#A95436"/>
+    <text x="30" y="20.5" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Full-Stack TypeScript</text>
+
+    <rect x="200" y="0" width="184" height="32" rx="16" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+    <circle cx="218" cy="16" r="3.5" fill="#A95436"/>
+    <text x="230" y="20.5" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">AI, RAG &amp; Vision ML</text>
+
+    <rect x="398" y="0" width="186" height="32" rx="16" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+    <circle cx="416" cy="16" r="3.5" fill="#A95436"/>
+    <text x="428" y="20.5" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Systems &amp; C / C++</text>
+
+    <rect x="598" y="0" width="188" height="32" rx="16" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+    <circle cx="616" cy="16" r="3.5" fill="#4D7C5D"/>
+    <text x="628" y="20.5" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">ESP32 &amp; Embedded</text>
+  </g>
+</svg>

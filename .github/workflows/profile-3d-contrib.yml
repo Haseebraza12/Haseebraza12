@@ -3,6 +3,9 @@ name: Generate 3D Contribution Calendar
 on:
   schedule:
     - cron: "0 18 * * *"
+  push:
+    branches:
+      - main
   workflow_dispatch:
 
 permissions:
@@ -10,6 +13,7 @@ permissions:
 
 jobs:
   generate:
+    if: github.actor != 'github-actions[bot]'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09
@@ -17,6 +21,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
+      - name: Apply off-white canvas background to 3D calendar
+        run: |
+          python3 -c '
+          from pathlib import Path
+          p = Path("profile-3d-contrib/profile-gitblock.svg")
+          text = p.read_text(encoding="utf-8")
+          text = text.replace("fill: #ffffff;", "fill: #FAF7F2;").replace("stroke: #ffffff;", "stroke: #FAF7F2;")
+          p.write_text(text, encoding="utf-8")
+          '
       - name: Commit generated calendar
         run: |
           git config user.name "github-actions[bot]"

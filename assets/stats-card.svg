@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-labelledby="stats-title">
+  <title id="stats-title">Haseebraza12 — Live GitHub Telemetry</title>
+  <rect x="1" y="1" width="578" height="230" rx="16" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
+  <rect x="28" y="24" width="4" height="24" rx="2" fill="#A95436"/>
+  <text x="42" y="39" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">GitHub Overview</text>
+  <circle cx="478" cy="34" r="4" fill="#4D7C5D"/>
+  <text x="488" y="38" fill="#51483F" font-family="'SFMono-Regular', Consolas, monospace" font-size="11" font-weight="600">LIVE SYNC</text>
+  <rect x="28" y="72" width="254" height="54" rx="10" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+  <text x="42" y="92" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">TOTAL REPOS</text>
+  <text x="268" y="96" text-anchor="end" fill="#191816" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">98</text>
+  <text x="42" y="113" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">60 public · 38 private</text>
+  <rect x="298" y="72" width="254" height="54" rx="10" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+  <text x="312" y="92" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">STARS EARNED</text>
+  <text x="538" y="96" text-anchor="end" fill="#191816" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">0</text>
+  <text x="312" y="113" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">0 repository forks</text>
+  <rect x="28" y="138" width="254" height="54" rx="10" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+  <text x="42" y="158" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">LANGUAGES</text>
+  <text x="268" y="162" text-anchor="end" fill="#191816" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">13</text>
+  <text x="42" y="179" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">Top: Python</text>
+  <rect x="298" y="138" width="254" height="54" rx="10" fill="#F2ECE2" stroke="#E2D9CB" stroke-width="1"/>
+  <text x="312" y="158" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1">FOLLOWERS</text>
+  <text x="538" y="162" text-anchor="end" fill="#191816" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700">0</text>
+  <text x="312" y="179" fill="#51483F" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11.5">@Haseebraza12</text>
+  <text x="28" y="213" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">Synced 2026-12-06 UTC · Auto-updated by GitHub Actions</text>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="580" height="232" viewBox="0 0 580 232" role="img" aria-labelledby="lang-title">
+  <title id="lang-title">Haseebraza12 — Language Distribution</title>
+  <defs>
+    <clipPath id="bar-clip">
+      <rect x="28" y="72" width="524" height="14" rx="7"/>
+    </clipPath>
+  </defs>
+  <rect x="1" y="1" width="578" height="230" rx="16" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
+  <rect x="28" y="24" width="4" height="24" rx="2" fill="#A95436"/>
+  <text x="42" y="39" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Language Footprint</text>
+  <text x="552" y="38" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="11">87 typed repos</text>
+  <rect x="28" y="72" width="524" height="14" rx="7" fill="#EFE7DA"/>
+  <g clip-path="url(#bar-clip)">
+    <rect x="28.00" y="72" width="150.57" height="14" fill="#A95436"/>
+    <rect x="178.57" y="72" width="90.34" height="14" fill="#2A2622"/>
+    <rect x="268.92" y="72" width="72.28" height="14" fill="#4D7C5D"/>
+    <rect x="341.20" y="72" width="66.25" height="14" fill="#C69249"/>
+    <rect x="407.45" y="72" width="36.14" height="14" fill="#5B7080"/>
+    <rect x="443.59" y="72" width="108.41" height="14" fill="#D69768"/>
+  </g>
+  <circle cx="34" cy="110" r="5" fill="#A95436"/>
+  <text x="48" y="114" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Python</text>
+  <text x="276" y="114" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">25 (28.7%)</text>
+  <circle cx="302" cy="110" r="5" fill="#2A2622"/>
+  <text x="316" y="114" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Jupyter Notebook</text>
+  <text x="544" y="114" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">15 (17.2%)</text>
+  <circle cx="34" cy="138" r="5" fill="#4D7C5D"/>
+  <text x="48" y="142" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">TypeScript</text>
+  <text x="276" y="142" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">12 (13.8%)</text>
+  <circle cx="302" cy="138" r="5" fill="#C69249"/>
+  <text x="316" y="142" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">JavaScript</text>
+  <text x="544" y="142" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">11 (12.6%)</text>
+  <circle cx="34" cy="166" r="5" fill="#5B7080"/>
+  <text x="48" y="170" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">HTML</text>
+  <text x="276" y="170" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">6 (6.9%)</text>
+  <circle cx="302" cy="166" r="5" fill="#D69768"/>
+  <text x="316" y="170" fill="#191816" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="600">Other</text>
+  <text x="544" y="170" text-anchor="end" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="12">18 (20.7%)</text>
+  <text x="28" y="213" fill="#77685A" font-family="'SFMono-Regular', Consolas, monospace" font-size="10.5">Synced 2026-12-06 UTC · Across owned repositories</text>
+</svg>
