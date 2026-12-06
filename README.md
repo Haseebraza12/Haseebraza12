@@ -246,7 +246,7 @@ Haseeb Raza:
 
 <!-- Auto-updated every 6 hours and on push by .github/workflows/update-repo-dashboard.yml -->
 <!-- REPOSITORY_DASHBOARD:START -->
-**98 repositories** &nbsp;·&nbsp; 60 public &nbsp;·&nbsp; 38 private
+**60 repositories** &nbsp;·&nbsp; 60 public &nbsp;·&nbsp; 0 private
 
 <details>
 <summary>Public repositories (60)</summary>
@@ -278,7 +278,7 @@ Haseeb Raza:
 | [Driver-Drowsiness](https://github.com/Haseebraza12/Driver-Drowsiness) | Jupyter Notebook | — |
 | [Esp32-Basic-Resource-Monitor](https://github.com/Haseebraza12/Esp32-Basic-Resource-Monitor) | C++ | — |
 | [Ghost-Ai](https://github.com/Haseebraza12/Ghost-Ai) | TypeScript | — |
-| [Haseebraza12](https://github.com/Haseebraza12/Haseebraza12) | — | Personal GitHub profile README |
+| [Haseebraza12](https://github.com/Haseebraza12/Haseebraza12) | Python | Personal GitHub profile README |
 | [iboothme_ideation](https://github.com/Haseebraza12/iboothme_ideation) | Python | — |
 | [Image-Editor](https://github.com/Haseebraza12/Image-Editor) | Python | — |
 | [Image-Processing-Code](https://github.com/Haseebraza12/Image-Processing-Code) | — | — |
@@ -313,52 +313,6 @@ Haseeb Raza:
 | [Video-Converter](https://github.com/Haseebraza12/Video-Converter) | Python | — |
 | [Web_Project](https://github.com/Haseebraza12/Web_Project) | JavaScript | — |
 | [Youtube-Description-Generator](https://github.com/Haseebraza12/Youtube-Description-Generator) | Jupyter Notebook | — |
-
-</details>
-
-<details>
-<summary>Private repositories (38; names and metadata are public)</summary>
-
-| Repository | Language | Description |
-| --- | --- | --- |
-| [aashana](https://github.com/Haseebraza12/aashana) | TypeScript | — |
-| [AdvancedBDM](https://github.com/Haseebraza12/AdvancedBDM) | C# | — |
-| [apexcalc](https://github.com/Haseebraza12/apexcalc) | Dart | — |
-| [Archery-Tycoon](https://github.com/Haseebraza12/Archery-Tycoon) | HTML | — |
-| [Ather](https://github.com/Haseebraza12/Ather) | Dart | — |
-| [Automation_doc](https://github.com/Haseebraza12/Automation_doc) | Python | — |
-| [blog-generator](https://github.com/Haseebraza12/blog-generator) | Python | — |
-| [Blog_creation](https://github.com/Haseebraza12/Blog_creation) | Python | — |
-| [bscs22115_info_security_assignment_1](https://github.com/Haseebraza12/bscs22115_info_security_assignment_1) | HTML | — |
-| [buisness-finance-project](https://github.com/Haseebraza12/buisness-finance-project) | Python | — |
-| [car_avoiding_game](https://github.com/Haseebraza12/car_avoiding_game) | Python | — |
-| [cyber-obsdian](https://github.com/Haseebraza12/cyber-obsdian) | Rust | — |
-| [Faah-tal-Error](https://github.com/Haseebraza12/Faah-tal-Error) | TypeScript | — |
-| [fairgig](https://github.com/Haseebraza12/fairgig) | TypeScript | — |
-| [Federated-Learning](https://github.com/Haseebraza12/Federated-Learning) | Python | — |
-| [instagram-reel-downloader](https://github.com/Haseebraza12/instagram-reel-downloader) | Python | — |
-| [miltary-radio-voice-changer](https://github.com/Haseebraza12/miltary-radio-voice-changer) | JavaScript | — |
-| [MultiGoGPT](https://github.com/Haseebraza12/MultiGoGPT) | TypeScript | — |
-| [OpenBoy](https://github.com/Haseebraza12/OpenBoy) | HTML | — |
-| [Phd-Thesis](https://github.com/Haseebraza12/Phd-Thesis) | — | — |
-| [Pitchex](https://github.com/Haseebraza12/Pitchex) | TypeScript | — |
-| [Pitchex-application](https://github.com/Haseebraza12/Pitchex-application) | Dart | — |
-| [portfolio-website](https://github.com/Haseebraza12/portfolio-website) | TypeScript | — |
-| [POs_System](https://github.com/Haseebraza12/POs_System) | Python | — |
-| [QSOL](https://github.com/Haseebraza12/QSOL) | JavaScript | — |
-| [RAG_TASK2](https://github.com/Haseebraza12/RAG_TASK2) | Python | — |
-| [resuforward](https://github.com/Haseebraza12/resuforward) | Python | — |
-| [scholar-scripts](https://github.com/Haseebraza12/scholar-scripts) | TypeScript | — |
-| [Senses-Mediation-App-](https://github.com/Haseebraza12/Senses-Mediation-App-) | — | Just tested the Ui capabilites |
-| [sharefree](https://github.com/Haseebraza12/sharefree) | Dart | — |
-| [SHViT-Mobile-Classifier](https://github.com/Haseebraza12/SHViT-Mobile-Classifier) | Dart | — |
-| [SpeakEasy-Simulation](https://github.com/Haseebraza12/SpeakEasy-Simulation) | C# | — |
-| [Specter](https://github.com/Haseebraza12/Specter) | JavaScript | — |
-| [TalentIQ](https://github.com/Haseebraza12/TalentIQ) | Python | — |
-| [Volume-Master-Mozilla](https://github.com/Haseebraza12/Volume-Master-Mozilla) | JavaScript | — |
-| [Volume_Master_Extension](https://github.com/Haseebraza12/Volume_Master_Extension) | JavaScript | — |
-| [wifi-sensing-kit-esp32](https://github.com/Haseebraza12/wifi-sensing-kit-esp32) | Python | — |
-| [y-combinator-pitch-deck-generator](https://github.com/Haseebraza12/y-combinator-pitch-deck-generator) | JavaScript | — |
 
 </details>
 <!-- REPOSITORY_DASHBOARD:END -->
