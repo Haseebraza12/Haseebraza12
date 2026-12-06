@@ -41,7 +41,7 @@ I like turning ideas into useful software and learning by building. My work span
 
 ## Project directory
 
-The directory below is refreshed automatically by GitHub Actions. Private repository names and descriptions are intentionally visible here; repository contents remain private.
+Once the [read-only token](docs/dashboard-automation.md) is configured, GitHub Actions refreshes this directory daily. Private repository names and descriptions are intentionally visible here; repository contents remain private.
 
 <!-- REPOSITORY_DASHBOARD:START -->
 **98 repositories** &nbsp;·&nbsp; 60 public &nbsp;·&nbsp; 38 private
