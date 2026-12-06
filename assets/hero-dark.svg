@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title description">
+  <title id="title">Haseeb — software, AI, and systems</title>
+  <desc id="description">Near-black editorial banner with cream typography and an abstract copper isometric shape.</desc>
+  <defs>
+    <linearGradient id="night" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#201f1d"/>
+      <stop offset="1" stop-color="#101110"/>
+    </linearGradient>
+    <linearGradient id="copper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e0a276"/>
+      <stop offset="1" stop-color="#a95436"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="22" fill="url(#night)"/>
+  <path d="M0 282h1200" stroke="#f4ecdf" stroke-opacity=".14"/>
+  <path d="M0 24h1200" stroke="#f4ecdf" stroke-opacity=".08"/>
+  <text x="78" y="153" fill="#f5eee3" font-family="Georgia, 'Times New Roman', serif" font-size="82" letter-spacing="2">HASEEB</text>
+  <text x="84" y="202" fill="#d2c4b2" font-family="Arial, Helvetica, sans-serif" font-size="18" letter-spacing="5">SOFTWARE  /  AI  /  SYSTEMS</text>
+  <text x="84" y="258" fill="#b7a795" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="2">IDEAS, BUILT INTO USEFUL THINGS</text>
+  <circle cx="1095" cy="72" r="3" fill="#d08a5f"/>
+  <g stroke="#f5eee3" stroke-opacity=".17" stroke-width="1">
+    <path d="M935 277h178M967 299h146M999 321h114"/>
+    <path d="M1041 218v103M1077 197v124M1113 218v103"/>
+  </g>
+  <g transform="translate(1036 132)">
+    <path d="m0 43 54-31 54 31-54 31z" fill="#e9ddcc"/>
+    <path d="m0 43 54 31v62L0 105z" fill="#39332e"/>
+    <path d="m108 43-54 31v62l54-31z" fill="url(#copper)"/>
+    <path d="m0 43 54-31 54 31-54 31z" fill="#f2d4b8"/>
+    <path d="m0 43 54-31 54 31-54 31z" fill="none" stroke="#191816" stroke-opacity=".58"/>
+    <path d="M54 74v62" stroke="#191816" stroke-opacity=".4"/>
+  </g>
+  <circle cx="996" cy="92" r="2" fill="#d08a5f"/>
+  <circle cx="1144" cy="147" r="2" fill="#d08a5f"/>
+</svg>
