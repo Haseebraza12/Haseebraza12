@@ -8,7 +8,7 @@
   <rect x="1" y="1" width="1198" height="220" rx="16" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
   <rect x="26" y="20" width="4" height="22" rx="2" fill="#A95436"/>
   <text x="42" y="38" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="700">Commit Runner</text>
-  <text x="1158" y="38" text-anchor="end" fill="#A95436" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">HI 0060 REPOS   00870 COMMITS</text>
+  <text x="1158" y="38" text-anchor="end" fill="#A95436" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">HI 0060 REPOS   00860 COMMITS</text>
   <g clip-path="url(#dino-clip)">
     <!-- Seamless warm paper clouds -->
     <g fill="#EFE7DA">
