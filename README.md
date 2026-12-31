@@ -281,13 +281,13 @@ Haseeb Raza:
 | [Esp32-Basic-Resource-Monitor](https://github.com/Haseebraza12/Esp32-Basic-Resource-Monitor) | C++ | — |
 | [Ghost-Ai](https://github.com/Haseebraza12/Ghost-Ai) | TypeScript | — |
 | [Haseebraza12](https://github.com/Haseebraza12/Haseebraza12) | Python | Personal GitHub profile README |
+| [HearNote](https://github.com/Haseebraza12/HearNote) | Dart | Accessible face-to-face conversations with typed notes and live offline captions powered by TinyASR on Android. |
 | [iboothme_ideation](https://github.com/Haseebraza12/iboothme_ideation) | Python | — |
 | [Image-Editor](https://github.com/Haseebraza12/Image-Editor) | Python | — |
 | [Image-Processing-Code](https://github.com/Haseebraza12/Image-Processing-Code) | — | — |
 | [Infomation-Retrieval-System](https://github.com/Haseebraza12/Infomation-Retrieval-System) | Jupyter Notebook | — |
 | [ITU_GPA_Caclulator](https://github.com/Haseebraza12/ITU_GPA_Caclulator) | Python | — |
 | [linkedin-post-generator](https://github.com/Haseebraza12/linkedin-post-generator) | — | — |
-| [Listencare](https://github.com/Haseebraza12/Listencare) | HTML | — |
 | [MIC_3](https://github.com/Haseebraza12/MIC_3) | Jupyter Notebook | — |
 | [MIC_4](https://github.com/Haseebraza12/MIC_4) | Jupyter Notebook | — |
 | [MIT_APP_LOCATOR](https://github.com/Haseebraza12/MIT_APP_LOCATOR) | — | — |
