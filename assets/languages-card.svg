@@ -8,33 +8,33 @@
   <rect x="1" y="1" width="578" height="232" rx="16" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
   <rect x="28" y="24" width="4" height="22" rx="2" fill="#A95436"/>
   <text x="42" y="42" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">Language Footprint</text>
-  <text x="552" y="42" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">52 typed repos</text>
+  <text x="552" y="42" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">53 typed repos</text>
   <rect x="28" y="70" width="524" height="14" rx="7" fill="#EFE7DA"/>
   <g clip-path="url(#bar-clip)">
-    <rect x="28.00" y="70" width="151.15" height="14" fill="#A95436"/>
-    <rect x="179.15" y="70" width="141.08" height="14" fill="#191816"/>
-    <rect x="320.23" y="70" width="50.38" height="14" fill="#4D7C5D"/>
-    <rect x="370.62" y="70" width="50.38" height="14" fill="#C69249"/>
-    <rect x="421.00" y="70" width="30.23" height="14" fill="#5B7080"/>
-    <rect x="451.23" y="70" width="100.77" height="14" fill="#D69768"/>
+    <rect x="28.00" y="70" width="148.30" height="14" fill="#A95436"/>
+    <rect x="176.30" y="70" width="148.30" height="14" fill="#191816"/>
+    <rect x="324.60" y="70" width="49.43" height="14" fill="#4D7C5D"/>
+    <rect x="374.04" y="70" width="49.43" height="14" fill="#C69249"/>
+    <rect x="423.47" y="70" width="29.66" height="14" fill="#5B7080"/>
+    <rect x="453.13" y="70" width="98.87" height="14" fill="#D69768"/>
   </g>
   <circle cx="34" cy="110" r="5" fill="#A95436"/>
   <text x="48" y="114" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Jupyter Notebook</text>
-  <text x="276" y="114" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">15 (28.8%)</text>
+  <text x="276" y="114" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">15 (28.3%)</text>
   <circle cx="302" cy="110" r="5" fill="#191816"/>
   <text x="316" y="114" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Python</text>
-  <text x="544" y="114" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">14 (26.9%)</text>
+  <text x="544" y="114" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">15 (28.3%)</text>
   <circle cx="34" cy="138" r="5" fill="#4D7C5D"/>
   <text x="48" y="142" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">JavaScript</text>
-  <text x="276" y="142" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">5 (9.6%)</text>
+  <text x="276" y="142" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">5 (9.4%)</text>
   <circle cx="302" cy="138" r="5" fill="#C69249"/>
   <text x="316" y="142" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">TypeScript</text>
-  <text x="544" y="142" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">5 (9.6%)</text>
+  <text x="544" y="142" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">5 (9.4%)</text>
   <circle cx="34" cy="166" r="5" fill="#5B7080"/>
   <text x="48" y="170" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">C++</text>
-  <text x="276" y="170" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">3 (5.8%)</text>
+  <text x="276" y="170" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">3 (5.7%)</text>
   <circle cx="302" cy="166" r="5" fill="#D69768"/>
   <text x="316" y="170" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">Other</text>
-  <text x="544" y="170" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">10 (19.2%)</text>
-  <text x="28" y="216" text-anchor="start" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Updated 2027-01-01 07:27 UTC · Owned repositories</text>
+  <text x="544" y="170" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="12" font-weight="500">10 (18.9%)</text>
+  <text x="28" y="216" text-anchor="start" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">Updated 2027-01-01 20:14 UTC · Owned repositories</text>
 </svg>

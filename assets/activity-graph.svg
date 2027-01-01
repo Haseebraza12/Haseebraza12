@@ -9,15 +9,15 @@
   <rect x="1" y="1" width="1198" height="224" rx="16" fill="#FAF7F2" stroke="#E2D9CB" stroke-width="1.5"/>
   <rect x="26" y="22" width="4" height="22" rx="2" fill="#A95436"/>
   <text x="42" y="40" text-anchor="start" fill="#191816" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="17" font-weight="700">30-Day Contribution Pulse</text>
-  <text x="1160" y="40" text-anchor="end" fill="#A95436" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">14 contributions  ·  Peak: 10 on 2026-12-06</text>
+  <text x="1160" y="40" text-anchor="end" fill="#A95436" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" font-weight="700">16 contributions  ·  Peak: 10 on 2026-12-06</text>
   <line x1="56" y1="68.0" x2="1160" y2="68.0" stroke="#E2D9CB" stroke-width="1" stroke-dasharray="4 4"/>
   <text x="44" y="72.0" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">10</text>
   <line x1="56" y1="125.0" x2="1160" y2="125.0" stroke="#E2D9CB" stroke-width="1" stroke-dasharray="4 4"/>
   <text x="44" y="129.0" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">5</text>
   <line x1="56" y1="182.0" x2="1160" y2="182.0" stroke="#E2D9CB" stroke-width="1" stroke-dasharray="4 4"/>
   <text x="44" y="186.0" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">0</text>
-  <polygon points="56.00,182 56.00,182.00 94.07,182.00 132.14,182.00 170.21,68.00 208.28,182.00 246.34,182.00 284.41,182.00 322.48,182.00 360.55,182.00 398.62,182.00 436.69,182.00 474.76,182.00 512.83,182.00 550.90,182.00 588.97,182.00 627.03,182.00 665.10,182.00 703.17,182.00 741.24,182.00 779.31,182.00 817.38,182.00 855.45,182.00 893.52,182.00 931.59,182.00 969.66,182.00 1007.72,182.00 1045.79,182.00 1083.86,182.00 1121.93,136.40 1160.00,182.00 1160.00,182" fill="url(#pulse-area)"/>
-  <polyline points="56.00,182.00 94.07,182.00 132.14,182.00 170.21,68.00 208.28,182.00 246.34,182.00 284.41,182.00 322.48,182.00 360.55,182.00 398.62,182.00 436.69,182.00 474.76,182.00 512.83,182.00 550.90,182.00 588.97,182.00 627.03,182.00 665.10,182.00 703.17,182.00 741.24,182.00 779.31,182.00 817.38,182.00 855.45,182.00 893.52,182.00 931.59,182.00 969.66,182.00 1007.72,182.00 1045.79,182.00 1083.86,182.00 1121.93,136.40 1160.00,182.00" fill="none" stroke="#A95436" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="56.00,182 56.00,182.00 94.07,182.00 132.14,182.00 170.21,68.00 208.28,182.00 246.34,182.00 284.41,182.00 322.48,182.00 360.55,182.00 398.62,182.00 436.69,182.00 474.76,182.00 512.83,182.00 550.90,182.00 588.97,182.00 627.03,182.00 665.10,182.00 703.17,182.00 741.24,182.00 779.31,182.00 817.38,182.00 855.45,182.00 893.52,182.00 931.59,182.00 969.66,182.00 1007.72,182.00 1045.79,182.00 1083.86,182.00 1121.93,136.40 1160.00,159.20 1160.00,182" fill="url(#pulse-area)"/>
+  <polyline points="56.00,182.00 94.07,182.00 132.14,182.00 170.21,68.00 208.28,182.00 246.34,182.00 284.41,182.00 322.48,182.00 360.55,182.00 398.62,182.00 436.69,182.00 474.76,182.00 512.83,182.00 550.90,182.00 588.97,182.00 627.03,182.00 665.10,182.00 703.17,182.00 741.24,182.00 779.31,182.00 817.38,182.00 855.45,182.00 893.52,182.00 931.59,182.00 969.66,182.00 1007.72,182.00 1045.79,182.00 1083.86,182.00 1121.93,136.40 1160.00,159.20" fill="none" stroke="#A95436" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
   <circle cx="56.00" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
   <circle cx="94.07" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
   <circle cx="132.14" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
@@ -47,7 +47,7 @@
   <circle cx="1045.79" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
   <circle cx="1083.86" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
   <circle cx="1121.93" cy="136.40" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
-  <circle cx="1160.00" cy="182.00" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
+  <circle cx="1160.00" cy="159.20" r="3" fill="#191816" stroke="#FAF7F2" stroke-width="1.5"/>
 <text x="56.0" y="206" text-anchor="start" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">2026-12-03</text>
 <text x="627.0344827586207" y="206" text-anchor="middle" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">2026-12-18</text>
 <text x="1160.0" y="206" text-anchor="end" fill="#77685A" font-family="'Space Grotesk', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="11" font-weight="500">2027-01-01</text>

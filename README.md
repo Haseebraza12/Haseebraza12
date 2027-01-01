@@ -248,10 +248,10 @@ Haseeb Raza:
 
 <!-- Auto-updated every 6 hours and on push by .github/workflows/update-repo-dashboard.yml -->
 <!-- REPOSITORY_DASHBOARD:START -->
-**60 repositories** &nbsp;·&nbsp; 60 public &nbsp;·&nbsp; 0 private
+**61 repositories** &nbsp;·&nbsp; 61 public &nbsp;·&nbsp; 0 private
 
 <details>
-<summary>Public repositories (60)</summary>
+<summary>Public repositories (61)</summary>
 
 | Repository | Language | Description |
 | --- | --- | --- |
@@ -288,6 +288,7 @@ Haseeb Raza:
 | [Infomation-Retrieval-System](https://github.com/Haseebraza12/Infomation-Retrieval-System) | Jupyter Notebook | — |
 | [ITU_GPA_Caclulator](https://github.com/Haseebraza12/ITU_GPA_Caclulator) | Python | — |
 | [linkedin-post-generator](https://github.com/Haseebraza12/linkedin-post-generator) | — | — |
+| [locomo-hybrid-retrieval](https://github.com/Haseebraza12/locomo-hybrid-retrieval) | Python | LoCoMo conversational memory experiments with lexical, dense and hybrid retrieval, adjacent-turn expansion and CPU-based QA. |
 | [MIC_3](https://github.com/Haseebraza12/MIC_3) | Jupyter Notebook | — |
 | [MIC_4](https://github.com/Haseebraza12/MIC_4) | Jupyter Notebook | — |
 | [MIT_APP_LOCATOR](https://github.com/Haseebraza12/MIT_APP_LOCATOR) | — | — |
